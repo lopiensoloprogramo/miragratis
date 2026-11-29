@@ -1475,7 +1475,12 @@ export const series: Serie[] = [
             title: "Episodio 8",
             file: "mega:LcY3zaYZ#XIOjxza2u6J-8LXHERVRTBtBdFOL-upSmFIO6e-15mo",
             download:"https://ouo.io/r6HILT",
-          },                              
+          },     
+                                                                       {
+            title: "Episodio 9",
+            file: "drive:1DaZy7ECmY176imj2khCoP21twUzJbYQd",
+            download:"https://ouo.io/XV6DdBj",
+          },                         
         ],
       },
       
