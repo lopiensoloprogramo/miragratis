@@ -1668,4 +1668,57 @@ export const series: Serie[] = [
       
     ],
   },
+   {
+    id: "20",
+    title: "Maxton Hall - The World Between Us",
+    year: 2024,
+    languaje:["Español Latino"],
+    description: "Ruby Bell, una estudiante becada, se convierte en testigo de un secreto explosivo en la escuela privada de Maxton Hall. Este inconveniente hará que James Beaufort, un heredero millonario tremendamente arrogante, se vea obligado a lidiar con ella. Y es que para bien o para mal, James está decidido a silenciarla, pero su enfrentamiento enciende una chispa inesperada entre ambos.",
+    trailer:"youtube:8R8OFQ5eyXU",
+    thumbnail: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDYN-K16JfAoijZqpbwB3T8uAPq_5KHUooEvblhFj6FDcVibfITOLfeEV8&s=10",
+    genre: ["Romance","Drama"],
+    createdAt: Date.now(),
+    seasons: [
+      {
+        seasonNumber: 1,
+        episodes: [
+          {
+            title: "Episodio 1",
+            file: "drive:1AriAk-4B210QQtC4HAhx7pwYQ-Fc8ubN",
+            download:"https://ouo.io/z5XGkK",
+          },
+          {
+            title: "Episodio 2",
+            file: "drive:10vR6-SZbdZdeuBaBnGEzmtl1FgP709gu",
+            download:"https://ouo.io/HYMw16",
+          },
+                    {
+            title: "Episodio 3",
+            file: "drive:1KDq0FnigWoHCKXM15Z60BA5bjfTE4rDB",
+            download:"https://ouo.io/0sE7y1",
+          },
+                              {
+            title: "Episodio 4",
+            file: "drive:1nwyOJ5ovQq3RonH9mXDBP2kQKpxfRMRT",
+            download:"https://ouo.io/s0EIPA",
+          },
+                                        {
+            title: "Episodio 5",
+            file: "drive:1NSuqC9hMGUEpgpX6MirZxlcOoqUwqLzz",
+            download:"https://ouo.io/K1aEhjt",
+            
+          },
+                                                  {
+            title: "Episodio 6",
+            file: "drive:1BF2LwsrnTEo6g9rLGEDhhu4BOhCzBaVF",
+            download:"https://ouo.io/5L0hYej",
+            
+          },
+             
+                                                    
+        ],
+      },
+      
+    ],
+  },
 ];
