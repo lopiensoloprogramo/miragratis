@@ -1587,6 +1587,24 @@ export const series: Serie[] = [
             download:"https://ouo.io/C09zM1",
             
           },
+                                                  {
+            title: "Episodio 6",
+            file: "drive:1w_v1Ks8Oce8AEtJ4mXNKuxM7Gmdi3tm9",
+            download:"https://ouo.io/sRcjoF",
+            
+          },
+                                                  {
+            title: "Episodio 7",
+            file: "drive:1I1yIBN6rgRXaI07MO6MgYoytRYpbVlr7",
+            download:"https://ouo.io/22BhRV",
+            
+          },
+                                                  {
+            title: "Episodio 8",
+            file: "drive:1y9IsGyV9w01WzFAUcOvNOO-b4S_u41ub",
+            download:"https://ouo.io/DupVEhz",
+            
+          },
 
                
                                                     
