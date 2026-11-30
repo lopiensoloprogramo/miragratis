@@ -2111,4 +2111,25 @@ export const movies: Movie[] = [
         ],
               
 },
+{
+    id: "91",
+    title: "Divergente",
+    year: 2014,
+    languaje:["Español Latino"],
+    description:"'Divergente' es la historia de una sociedad que se divide en cinco categorías: Verdad, Abnegación, Osadía, Cordialidad y Erudición. Todos los miembros de esta sociedad tienen que elegir a una edad temprana, los dieciséis años, a qué bando creen pertenecer, atendiendo a sus virtudes personales más destacadas. En este dilema se encuentra la protagonista, Beatrice, que sorprende a todos sus allegados y amigos con la decisión que toma. Beatrice, que pasa a llamarse más tarde Tris, tiene que buscar su lugar adecuado, pero ella no es como el resto. Guarda un secreto que podría ser definitivo para mantener el orden social descrito y también para salvar su propia vida.",
+    trailer:"youtube:_MHJPwThKNQ",
+    thumbnail: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmS0tQHHThFsPkDY3ZReyDQi2bSBt2odAxZeVZkoIwfg&s=10",
+    genre: ["Accion","Aventura","Ciencia Ficción"],
+    gallery:[],
+        opcion: [
+          {
+            title: "Opcion 1",
+            file: "drive:1eFGfmKEm9wZJLg5HKlHLAcwWHOskIjtd",
+            download:"https://ouo.io/qPu51Zo",
+          },
+
+ 
+        ],
+              
+},
 ];
