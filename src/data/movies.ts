@@ -2132,4 +2132,25 @@ export const movies: Movie[] = [
         ],
               
 },
+{
+    id: "92",
+    title: "Apocalipsis Z: Nuevo mundo (2026)",
+    year: 2026,
+    languaje:["Español"],
+    description:"Secuela de 'Apocalipsis Z: El principio del fin'. La historia nos traslada a unas Islas Canarias que se han convertido en el último refugio de Europa tras el brote del virus TSJ. Cuando una misión especial parte hacia la península en busca de suministros vitales, Roberto (Carlos Alcaide) se une al equipo con dudosas intenciones. La peligrosa operación se transforma en una carrera desesperada por la supervivencia, y Roberto y sus compañeros se encontrarán entre hordas de infectados y lealtades divididas. Entonces surge la eterna pregunta: ¿salvarse uno mismo o arriesgarlo todo para salvar lo poco que queda de humanidad?",
+    trailer:"youtube:mOSlem4qjGA",
+    thumbnail: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-fD917m7ckINfO8KMe5gyxfgD1509p7K19zTnyHbntSyIAhGVfc5MBx0&s=10",
+    genre: ["Accion","Aventura","Ciencia Ficción"],
+    gallery:[],
+        opcion: [
+          {
+            title: "Opcion 1",
+            file: "drive:11S7aBoO-10tyIIThVPFpRuNBLkRX_rIz",
+            download:"https://ouo.io/2Fq91g2",
+          },
+
+ 
+        ],
+              
+},
 ];
