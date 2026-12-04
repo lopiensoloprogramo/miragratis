@@ -2174,4 +2174,25 @@ export const movies: Movie[] = [
         ],
               
 },
+{
+    id: "94",
+    title: "El pasajero del diablo (2026)",
+    year: 2026,
+    languaje:["Español Latino"],
+    description:"Tras presenciar un espantoso accidente de tráfico en la autopista, una joven pareja pronto se da cuenta de que no salieron solos del lugar del accidente, ya que una presencia demoníaca llamada el Pasajero, que no se detendrá hasta reclamarlos a ambos, convierte su aventura en furgoneta en una pesadilla.",
+    trailer:"youtube:qh7FO7NdxCI",
+    thumbnail: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7Np9vIyL1yLviAu_Vj5tfxz_pTDCDmSWjyKJC56AYRg&s=10",
+    genre: ["Terror"],
+    gallery:[],
+        opcion: [
+          {
+            title: "Opcion 1",
+            file: "drive:1rHOP8IU5wo4mURODMwipFgU1x0BBcJjO",
+            download:"https://ouo.io/vTZKY7",
+          },
+
+ 
+        ],
+              
+},
 ];
