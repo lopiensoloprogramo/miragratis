@@ -2153,4 +2153,25 @@ export const movies: Movie[] = [
         ],
               
 },
+{
+    id: "93",
+    title: "Insaciable (2026)",
+    year: 2026,
+    languaje:["Español Latino"],
+    description:"Cuando Hana, una estudiante de medicina de primer año, se obsesiona con perder peso tras reencontrarse con una amiga que luce una transformación dramática, se ve arrastrada a un perturbador mundo de obsesión por la imagen corporal. Motivada por su interés amoroso, la influencer de fitness Alanya, para unirse a un programa de transformación extrema, Hana comienza a tomar las pastillas de dieta que su amiga le dio.",
+    trailer:"youtube:Ms3TACNtEbU",
+    thumbnail: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTf3GbbRxVx6IRpQGGS-0NL4AgyO6-fPh1MxvO5e9CWN3VJAYyQG4vhTOI&s=10",
+    genre: ["Terror"],
+    gallery:[],
+        opcion: [
+          {
+            title: "Opcion 1",
+            file: "drive:1pbRMGZqVpJPMCgNTX6emas_-_Kub5Inc",
+            download:"https://ouo.io/DJH0fZ",
+          },
+
+ 
+        ],
+              
+},
 ];
