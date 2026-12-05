@@ -1740,7 +1740,47 @@ export const series: Serie[] = [
              
                                                     
         ],
+  
       },
+      {
+           seasonNumber: 2,
+                episodes: [
+          {
+            title: "Episodio 1",
+            file: "drive:1vi-OVzc2f08gePjtAVtFiJqYGerpKXA2",
+            download:"https://ouo.io/6ZUNqZW",
+          },
+          {
+            title: "Episodio 2",
+            file: "drive:1cUFfzxYcMgUMJbuS_19RpsLl0jeJvMiZ",
+            download:"https://ouo.io/XEnpiD",
+          },
+                    {
+            title: "Episodio 3",
+            file: "drive:1hcXwhapBvnn8OQE_UgCBqxxJNKNbRcDi",
+            download:"https://ouo.io/bMXdVt",
+          },
+                              {
+            title: "Episodio 4",
+            file: "drive:1IPCaMKJrk5FvSOQFlSOrQB0UMvjfhXre",
+            download:"https://ouo.io/Uj3qzOM",
+          },
+                                        {
+            title: "Episodio 5",
+            file: "drive:1B7kBKDWONTLRWoNTwDCCdvJIPTspjCE5",
+            download:"https://ouo.io/RVQcL5",
+            
+          },
+                                                  {
+            title: "Episodio 6",
+            file: "drive:1yCEi2NT_PKoZtbtuyysrwNxbO7Qb_RjP",
+            download:"https://ouo.io/CiMKU8",
+            
+          },
+             
+                                                    
+        ],
+      }
       
     ],
   },
