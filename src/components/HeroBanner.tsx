@@ -26,7 +26,7 @@ export default function HeroBanner({ serie }: { serie: Serie }) {
           {"Una violencia sin precedentes ha traído el caos al Reino del Trébol. La irrupción de la “Tríada Oscura” (Dark Triad), que alberga el poder de demonios de alto rango. Ni siquiera los capitanes de los Caballeros Mágicos pudieron resistir y fueron llevados; la última esperanza se derrumbó. En una situación desesperada, sin embargo, hay quien sigue levantándose una y otra vez.En un mundo donde la magia lo es todo, el único ser que está fuera de las leyes de la magia: Asta."}
         </p>
 
-        <Link to={`/movie/${(serie.id).replace("1","16")}`}>
+        <Link to={`/serie/${(serie.id).replace("1","16")}`}>
           <button onClick={openAddirecto}
           className="bg-red-600 px-6 py-2 rounded hover:bg-red-700 transition">
             
