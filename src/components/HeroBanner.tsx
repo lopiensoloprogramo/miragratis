@@ -1,16 +1,16 @@
-import type  { Movie} from "../types/Movie";
+import type  { Serie} from "../types/Serie";
 import { Link } from "react-router-dom";
 
 const openAddirecto = () => {
   window.open("https://omg10.com/4/10893314", "_blank");
 };
 
-export default function HeroBanner({ movie }: { movie: Movie }) {
+export default function HeroBanner({ serie }: { serie: Serie }) {
   return (
     <div className="relative w-full h-[85vh] mb-8">
       {/* imagen de fondo */}
       <img
-        src={"https://spoiler.mx/wp-content/uploads/2026/10/The-Hunger-Games-Sunrise-on-the-Reaping-1536x864.webp"}
+        src={"https://wallpaperaccess.com/full/4767255.jpg"}
         className="w-full h-full object-cover"
       />
 
@@ -19,14 +19,14 @@ export default function HeroBanner({ movie }: { movie: Movie }) {
 
      
       <div className="absolute bottom-10 left-10 max-w-xl">
-     <h1 className="text-4xl text-white font-bold mb-4">{ "ESTRENO: LOS JUEGOS DEL HAMBRE AMANECER EN LA COSECHA"}</h1>
+     <h1 className="text-4xl text-white font-bold mb-4">{ "ESTRENO: BLACK CLOVER CAPITULO 10 TEMPORADA 2"}</h1>
        
 
         <p className="text-gray-300 mb-4 line-clamp-3">
-          {"Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy."}
+          {"Una violencia sin precedentes ha traído el caos al Reino del Trébol. La irrupción de la “Tríada Oscura” (Dark Triad), que alberga el poder de demonios de alto rango. Ni siquiera los capitanes de los Caballeros Mágicos pudieron resistir y fueron llevados; la última esperanza se derrumbó. En una situación desesperada, sin embargo, hay quien sigue levantándose una y otra vez.En un mundo donde la magia lo es todo, el único ser que está fuera de las leyes de la magia: Asta."}
         </p>
 
-        <Link to={`/movie/${(movie.id).replace("1","90")}`}>
+        <Link to={`/movie/${(serie.id).replace("1","16")}`}>
           <button onClick={openAddirecto}
           className="bg-red-600 px-6 py-2 rounded hover:bg-red-700 transition">
             

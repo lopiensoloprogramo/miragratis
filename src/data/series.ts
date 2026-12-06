@@ -1480,7 +1480,12 @@ export const series: Serie[] = [
             title: "Episodio 9",
             file: "drive:1DaZy7ECmY176imj2khCoP21twUzJbYQd",
             download:"https://ouo.io/XV6DdBj",
-          },                         
+          },  
+                                                                                 {
+            title: "Episodio 10",
+            file: "drive:187hqo6vQalwE3VZ6p8LZ04lxxMVArhev",
+            download:"https://ouo.io/nHAuzu",
+          },                        
         ],
       },
       

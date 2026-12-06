@@ -2195,4 +2195,25 @@ export const movies: Movie[] = [
         ],
               
 },
+{
+    id: "95",
+    title: "Conjuring: The Beyond",
+    year: 2022,
+    languaje:["Español Latino"],
+    description:"Un estudio del sueño sale mal cuando los participantes comienzan a desaparecer.",
+    trailer:"youtube:NWYVDq5wcfg",
+    thumbnail: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHEp6CO2tZkcdeD9XgljmsDTM_XHut7dc5WvUqsgO3g1PM2YoWLrtKvI4&s=10",
+    genre: ["Terror"],
+    gallery:[],
+        opcion: [
+          {
+            title: "Opcion 1",
+            file: "drive:1NYa6yJQNUOkNMe8oq20dbMYdrr0YpwKv",
+            download:"https://ouo.io/PW8HJH",
+          },
+
+ 
+        ],
+              
+},
 ];
