@@ -2216,4 +2216,25 @@ export const movies: Movie[] = [
         ],
               
 },
+{
+    id: "96",
+    title: "El Joven Washington (2026)",
+    year: 2026,
+    languaje:["Español Latino"],
+    description:"Antes de liderar una nación, George Washington era un joven soldado en un conflicto global. Con alianzas desmoronándose y la guerra acercándose, debe elegir en quién confiar y enfrentar al líder en que se está convirtiendo.",
+    trailer:"youtube:wxmActnuus0",
+    thumbnail: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlI57m_T50PLgBEC7hoUVk96QowYNBthEEJszME8LrGwd005qk63UpaUvM&s=10",
+    genre: ["Bélica"],
+    gallery:[],
+        opcion: [
+          {
+            title: "Opcion 1",
+            file: "drive:14Dq7zq60OiZwuHtiAHFMyAzdLAw_s-hL",
+            download:"https://ouo.io/5kgbli",
+          },
+
+ 
+        ],
+              
+},
 ];
