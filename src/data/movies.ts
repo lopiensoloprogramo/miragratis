@@ -2237,4 +2237,25 @@ export const movies: Movie[] = [
         ],
               
 },
+{
+    id: "97",
+    title: "Hereditary (El legado del Diablo)",
+    year: 2018,
+    languaje:["Español Latino"],
+    description:"Comienzan a ocurrir sucesos extraños en el hogar de los Graham tras el fallecimiento de la abuela y matriarca, quien legó su casa a su hija Annie. Annie Graham, una galerista casada y madre de dos hijos, no disfrutó de una infancia muy feliz al lado de su madre, y considera que la muerte de esta podría ser una oportunidad para empezar de nuevo. Sin embargo, la situación se torna complicada cuando su hija menor empieza a percibir figuras fantasmales, que también comienzan a manifestarse ante su hermano.",
+    trailer:"youtube:yiPvtoNMRa4",
+    thumbnail: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrfvwULGXh3z3f60dUSIHpjEIyu5Irn6uJIFNq7x2qbQ&s=10",
+    genre: ["Terror","Suspenso"],
+    gallery:[],
+        opcion: [
+          {
+            title: "Opcion 1",
+            file: "drive:1N0uUifZGdin0Ztpr9CpBVaSBOth_9Yrr",
+            download:"https://ouo.io/bV7PfK",
+          },
+
+ 
+        ],
+              
+},
 ];
