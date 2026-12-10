@@ -1785,6 +1785,23 @@ export const series: Serie[] = [
              
                                                     
         ],
+      },
+       {
+           seasonNumber: 3,
+                episodes: [
+          {
+            title: "Episodio 1",
+            file: "drive:16sSbAN7mowxERR43mnHzuzgXOHLJpz9g",
+            download:"https://ouo.io/PBEdFGD",
+          },
+          {
+            title: "Episodio 2",
+            file: "drive:1Vj_fcR2qR96YH4KmyssL8fxjZ2JOVKzR",
+            download:"https://ouo.io/sP71Jj",
+          },
+             
+                                                    
+        ],
       }
       
     ],
