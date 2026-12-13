@@ -233,7 +233,7 @@ export default function SerieDetail() {
                   </h3>
 
                   <div className="w-full md:max-w-md mx-auto md:mx-0">
-                    <VideoPlayer item={serie.trailer} />
+                    <VideoPlayer item={serie.trailer}  isTrailer={true} />
                   </div>
 
                 </div>

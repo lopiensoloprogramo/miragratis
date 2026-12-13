@@ -26,7 +26,7 @@ export default function VideoPlayer({
 
   const MAX_CLICKS = 10;
 
-  // Detectar tipos
+  // Detectar tipos de video
   const isDrive = item?.startsWith("drive:");
   const driveId = isDrive ? item.replace("drive:", "") : null;
 
@@ -36,12 +36,16 @@ export default function VideoPlayer({
   const isMega = item?.startsWith("mega:");
   const megaId = isMega ? item.replace("mega:", "") : null;
 
-  const isUnlocked = !requireClicks || unlocked;
+  // Los trailers nunca necesitan desbloqueo
+  const isUnlocked = isTrailer || !requireClicks || unlocked;
 
+  // ==========================================
   // DETECTOR ADBLOCK
-  // Solo se ejecuta cuando se abre el reproductor
+  // SOLO PELICULAS Y SERIES
+  // ==========================================
+
   useEffect(() => {
-    // Los tráileres no necesitan detector de AdBlock.
+    // Si es trailer, no ejecutar el detector.
     if (!item || isTrailer) {
       setAdBlockStatus("clear");
       return;
@@ -90,8 +94,8 @@ export default function VideoPlayer({
       } catch (error) {
         console.error("Error detectando AdBlock:", error);
 
+        // Si falla el detector, permitir reproducir.
         if (active) {
-          // Si falla el detector, no bloquear al usuario.
           setAdBlockStatus("clear");
         }
       } finally {
@@ -107,7 +111,10 @@ export default function VideoPlayer({
     };
   }, [item, detectionAttempt, isTrailer]);
 
-  // Publicidad existente
+  // ==========================================
+  // PUBLICIDAD
+  // ==========================================
+
   const openAddirecto = () => {
     let clicks = parseInt(localStorage.getItem("ad_clicks") || "0");
 
@@ -125,9 +132,15 @@ export default function VideoPlayer({
     localStorage.setItem("ad_clicks", clicks.toString());
   };
 
-  // Control de los diez clics
+  // ==========================================
+  // CONTROL DE LOS DIEZ CLICS
+  // SOLO PELICULAS Y SERIES
+  // ==========================================
+
   const handlePlayerClick = () => {
-    if (unlocked || (!isTrailer && adBlockStatus !== "clear")) return;
+    if (isTrailer) return;
+
+    if (unlocked || adBlockStatus !== "clear") return;
 
     if (showAd) {
       openAddirecto();
@@ -148,7 +161,10 @@ export default function VideoPlayer({
     setUnlocked(false);
   }, [item]);
 
-  // Cargar video
+  // ==========================================
+  // CARGAR VIDEO
+  // ==========================================
+
   const getVideoUrl = async (item: string) => {
     try {
       const res = await fetch(
@@ -156,6 +172,7 @@ export default function VideoPlayer({
       );
 
       const data = await res.json();
+
       return data.url;
     } catch (err) {
       console.error("Error obteniendo video:", err);
@@ -174,24 +191,36 @@ export default function VideoPlayer({
       return;
     }
 
+    let active = true;
+
     const load = async () => {
       setLoading(true);
       setVideoUrl("");
 
       const url = await getVideoUrl(item);
 
-      setVideoUrl(url);
-      setLoading(false);
+      if (active) {
+        setVideoUrl(url);
+        setLoading(false);
+      }
     };
 
     load();
+
+    return () => {
+      active = false;
+    };
   }, [item]);
 
   const progress = (clickCount / MAX_CLICKS) * 100;
   const circumference = 264;
 
-  // Solo permitir reproducir si el detector da luz verde
-  const canPlay = (isTrailer || adBlockStatus === "clear") && isUnlocked;
+  // ==========================================
+  // PERMITIR REPRODUCCION
+  // ==========================================
+
+  const canPlay =
+    (isTrailer || adBlockStatus === "clear") && isUnlocked;
 
   return (
     <div className="w-full aspect-[16/8] md:aspect-[16/8] bg-black rounded-lg overflow-hidden relative">
@@ -199,6 +228,7 @@ export default function VideoPlayer({
       {/* COMPROBANDO ADBLOCK */}
       {!isTrailer && adBlockStatus === "checking" && (
         <div className="absolute inset-0 z-30 flex flex-col items-center justify-center bg-black text-white p-6 text-center">
+
           <div className="w-10 h-10 border-4 border-gray-600 border-t-red-500 rounded-full animate-spin mb-4" />
 
           <p className="font-semibold text-sm">
@@ -208,6 +238,7 @@ export default function VideoPlayer({
           <p className="text-xs text-gray-400 mt-2">
             Un momento, por favor.
           </p>
+
         </div>
       )}
 
@@ -216,6 +247,7 @@ export default function VideoPlayer({
         <div className="absolute inset-0 z-30 flex flex-col items-center justify-center bg-black text-white p-5 text-center">
 
           <div className="w-16 h-16 rounded-full bg-red-500/15 flex items-center justify-center mb-4">
+
             <svg
               xmlns="http://www.w3.org/2000/svg"
               viewBox="0 0 24 24"
@@ -228,6 +260,7 @@ export default function VideoPlayer({
               <path d="M12 17h.01" />
               <path d="M10.3 3.9 2.5 17.4a2 2 0 0 0 1.7 3h15.6a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z" />
             </svg>
+
           </div>
 
           <h3 className="text-lg font-bold text-red-500 mb-2">
@@ -251,68 +284,80 @@ export default function VideoPlayer({
           <p className="text-xs text-gray-500 mt-4">
             Gracias por apoyar a MiraGratis ❤️
           </p>
+
         </div>
       )}
 
-      {/* BLOQUEO DE REPRODUCCIÓN: SOLO PELÍCULAS */}
-      {(isTrailer || adBlockStatus === "clear") && requireClicks && !unlocked && (
-        <div className="absolute inset-0 z-20 flex flex-col items-center justify-center bg-black text-white">
+      {/* BLOQUEO DE REPRODUCCION */}
+      {/* SOLO PELICULAS Y SERIES, NUNCA TRAILERS */}
+      {!isTrailer &&
+        adBlockStatus === "clear" &&
+        requireClicks &&
+        !unlocked && (
+          <div className="absolute inset-0 z-20 flex flex-col items-center justify-center bg-black text-white">
 
-          <button
-            onClick={handlePlayerClick}
-            className="flex flex-col items-center justify-center gap-3 active:scale-95 transition-transform"
-          >
-            <div className="relative w-24 h-24">
-              <svg
-                viewBox="0 0 100 100"
-                className="w-full h-full -rotate-90"
-              >
-                <circle
-                  cx="50"
-                  cy="50"
-                  r="42"
-                  fill="none"
-                  stroke="#404040"
-                  strokeWidth="6"
-                />
+            <button
+              onClick={handlePlayerClick}
+              className="flex flex-col items-center justify-center gap-3 active:scale-95 transition-transform"
+            >
 
-                <circle
-                  cx="50"
-                  cy="50"
-                  r="42"
-                  fill="none"
-                  stroke="#ef4444"
-                  strokeWidth="6"
-                  strokeLinecap="round"
-                  strokeDasharray={circumference}
-                  strokeDashoffset={
-                    circumference - (progress / 100) * circumference
-                  }
-                  className="transition-all duration-300"
-                />
-              </svg>
+              <div className="relative w-24 h-24">
 
-              <div className="absolute inset-0 flex items-center justify-center">
-                <span className="text-2xl font-bold">
-                  {clickCount}/{MAX_CLICKS}
-                </span>
+                <svg
+                  viewBox="0 0 100 100"
+                  className="w-full h-full -rotate-90"
+                >
+
+                  <circle
+                    cx="50"
+                    cy="50"
+                    r="42"
+                    fill="none"
+                    stroke="#404040"
+                    strokeWidth="6"
+                  />
+
+                  <circle
+                    cx="50"
+                    cy="50"
+                    r="42"
+                    fill="none"
+                    stroke="#ef4444"
+                    strokeWidth="6"
+                    strokeLinecap="round"
+                    strokeDasharray={circumference}
+                    strokeDashoffset={
+                      circumference - (progress / 100) * circumference
+                    }
+                    className="transition-all duration-300"
+                  />
+
+                </svg>
+
+                <div className="absolute inset-0 flex items-center justify-center">
+                  <span className="text-2xl font-bold">
+                    {clickCount}/{MAX_CLICKS}
+                  </span>
+                </div>
+
               </div>
-            </div>
 
-            <span className="text-sm font-semibold">
-              {clickCount === 0
-                ? "Presiona para reproducir"
-                : clickCount === 5
-                ? "¡Último clic!"
-                : "Preparando video..."}
-            </span>
+              <span className="text-sm font-semibold">
+                {clickCount === 0
+                  ? "Presiona para reproducir"
+                  : clickCount === 5
+                  ? "¡Último clic!"
+                  : "Preparando video..."}
+              </span>
 
-            <span className="text-xs text-gray-400">
-              {`Progreso: ${clickCount} de 10`}
-            </span>
-          </button>
-        </div>
-      )}
+              <span className="text-xs text-gray-400">
+                {`Progreso: ${clickCount} de 10`}
+              </span>
+
+            </button>
+
+          </div>
+        )}
 
       {/* YOUTUBE */}
       {canPlay && isYoutube && youtubeId && (
@@ -360,11 +405,16 @@ export default function VideoPlayer({
       )}
 
       {/* ERROR */}
-      {canPlay && !loading && !isDrive && !isYoutube && !isMega && !videoUrl && (
-        <div className="absolute inset-0 flex items-center justify-center text-white">
-          Video no disponible
-        </div>
-      )}
+      {canPlay &&
+        !loading &&
+        !isDrive &&
+        !isYoutube &&
+        !isMega &&
+        !videoUrl && (
+          <div className="absolute inset-0 flex items-center justify-center text-white">
+            Video no disponible
+          </div>
+        )}
 
       {/* LOADER */}
       {canPlay && loading && (
@@ -372,6 +422,7 @@ export default function VideoPlayer({
           <div className="w-10 h-10 border-4 border-gray-600 border-t-white rounded-full animate-spin"></div>
         </div>
       )}
+
     </div>
   );
 }

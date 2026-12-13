@@ -110,7 +110,7 @@ export default function MovieDetail() {
                   </h3>
 
                   <div className="w-full md:max-w-md mx-auto md:mx-0">
-                    <VideoPlayer item={movie.trailer} />
+                    <VideoPlayer item={movie.trailer}  isTrailer={true}/>
                   </div>
                 </div>
               )}
