@@ -5,10 +5,12 @@ export default function VideoPlayer({
   item,
   showAd = false,
   requireClicks = false,
+  isTrailer = false,
 }: {
   item: string;
   showAd?: boolean;
   requireClicks?: boolean;
+  isTrailer?: boolean;
 }) {
   const [videoUrl, setVideoUrl] = useState("");
   const [loading, setLoading] = useState(true);
@@ -39,7 +41,8 @@ export default function VideoPlayer({
   // DETECTOR ADBLOCK
   // Solo se ejecuta cuando se abre el reproductor
   useEffect(() => {
-    if (!item) {
+    // Los tráileres no necesitan detector de AdBlock.
+    if (!item || isTrailer) {
       setAdBlockStatus("clear");
       return;
     }
@@ -102,7 +105,7 @@ export default function VideoPlayer({
       window.clearTimeout(timer);
       bait?.remove();
     };
-  }, [item, detectionAttempt]);
+  }, [item, detectionAttempt, isTrailer]);
 
   // Publicidad existente
   const openAddirecto = () => {
@@ -124,7 +127,7 @@ export default function VideoPlayer({
 
   // Control de los diez clics
   const handlePlayerClick = () => {
-    if (unlocked || adBlockStatus !== "clear") return;
+    if (unlocked || (!isTrailer && adBlockStatus !== "clear")) return;
 
     if (showAd) {
       openAddirecto();
@@ -188,13 +191,13 @@ export default function VideoPlayer({
   const circumference = 264;
 
   // Solo permitir reproducir si el detector da luz verde
-  const canPlay = adBlockStatus === "clear" && isUnlocked;
+  const canPlay = (isTrailer || adBlockStatus === "clear") && isUnlocked;
 
   return (
     <div className="w-full aspect-[16/8] md:aspect-[16/8] bg-black rounded-lg overflow-hidden relative">
 
       {/* COMPROBANDO ADBLOCK */}
-      {adBlockStatus === "checking" && (
+      {!isTrailer && adBlockStatus === "checking" && (
         <div className="absolute inset-0 z-30 flex flex-col items-center justify-center bg-black text-white p-6 text-center">
           <div className="w-10 h-10 border-4 border-gray-600 border-t-red-500 rounded-full animate-spin mb-4" />
 
@@ -209,7 +212,7 @@ export default function VideoPlayer({
       )}
 
       {/* BLOQUEO POR ADBLOCK */}
-      {adBlockStatus === "blocked" && (
+      {!isTrailer && adBlockStatus === "blocked" && (
         <div className="absolute inset-0 z-30 flex flex-col items-center justify-center bg-black text-white p-5 text-center">
 
           <div className="w-16 h-16 rounded-full bg-red-500/15 flex items-center justify-center mb-4">
@@ -252,7 +255,7 @@ export default function VideoPlayer({
       )}
 
       {/* BLOQUEO DE REPRODUCCIÓN: SOLO PELÍCULAS */}
-      {adBlockStatus === "clear" && requireClicks && !unlocked && (
+      {(isTrailer || adBlockStatus === "clear") && requireClicks && !unlocked && (
         <div className="absolute inset-0 z-20 flex flex-col items-center justify-center bg-black text-white">
 
           <button
