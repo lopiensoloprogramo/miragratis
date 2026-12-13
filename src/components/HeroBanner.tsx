@@ -10,7 +10,7 @@ export default function HeroBanner({ serie }: { serie: Serie }) {
     <div className="relative w-full h-[85vh] mb-8">
       {/* imagen de fondo */}
       <img
-        src={"https://wallpaperaccess.com/full/4767255.jpg"}
+        src={"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxhxLc9DyEjzW2AYBfwBp-IcXLoVJ3gnDwvycfDFR977qeHdlRmfAkLbp7&s=10"}
         className="w-full h-full object-cover"
       />
 
@@ -19,7 +19,7 @@ export default function HeroBanner({ serie }: { serie: Serie }) {
 
      
       <div className="absolute bottom-10 left-10 max-w-xl">
-     <h1 className="text-4xl text-white font-bold mb-4">{ "ESTRENO: BLACK CLOVER CAPITULO 10 TEMPORADA 2"}</h1>
+     <h1 className="text-4xl text-white font-bold mb-4">{ "ESTRENO: BLACK CLOVER CAPITULO 11 TEMPORADA 2"}</h1>
        
 
         <p className="text-gray-300 mb-4 line-clamp-3">
