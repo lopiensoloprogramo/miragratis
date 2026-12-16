@@ -2258,4 +2258,25 @@ export const movies: Movie[] = [
         ],
               
 },
+{
+    id: "98",
+    title: "Rápidos y furiosos X (2023)",
+    year: 2023,
+    languaje:["Español Latino"],
+    description:"A través de varias misiones y contra lo imposible, Dom Toretto y su familia han sido más astutos y más rápidos que todos los enemigos se le han cruzado en su camino. Ahora se enfrentan a su enemigo más letal: una amenaza aterradora que surge de las sombras del pasado que está alimentado de una venganza sangrienta, y está decidido a destruir a su familia y destruir todo, y a cualquier persona, a los que Dom ama.",
+    trailer:"youtube:sdNv9aUf900",
+    thumbnail: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRyiS_ho8wUVhkC6rd02_qC4mpBDOq92avZLZaN334JQ&s=10",
+    genre: ["Acción","Aventura"],
+    gallery:[],
+        opcion: [
+          {
+            title: "Opcion 1",
+            file: "drive:1uaMksdMeCgY1aletJV_1fJDTsvqHgJJR",
+            download:"https://ouo.io/fWurUk5",
+          },
+
+ 
+        ],
+              
+},
 ];
