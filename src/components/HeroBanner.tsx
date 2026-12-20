@@ -11,7 +11,7 @@ export default function HeroBanner({ movie }: { movie: Movie }) {
     <div className="relative w-full h-[85vh] mb-8">
       {/* imagen de fondo */}
       <img
-        src={"https://www.xtrafondos.com/wallpapers/resized/avengers-doomsday-14568.jpg?s=large"}
+        src={"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfkLWSCKMtWovS1mL3x6cRPXR8vFNz-CZCmp3Z4d3vyh7usno24-QJfkg&s=10"}
         className="w-full h-full object-cover"
       />
 
