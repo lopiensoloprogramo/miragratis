@@ -2279,4 +2279,25 @@ export const movies: Movie[] = [
         ],
               
 },
+{
+    id: "99",
+    title: "Avengers: Doomsday",
+    year: 2026,
+    languaje:["Español Latino"],
+    description:"Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
+    trailer:"youtube:eJUdJoySLII",
+    thumbnail: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTr2LWWkuP9EqgHGyQjCfHhzin65EQ-n0TE1DASWr2Xvg&s=10",
+    genre: ["Marvel","Super Heroes","Acción","Aventura","Familia"],
+    gallery:[],
+        opcion: [
+          {
+            title: "Opcion 1",
+            file: "drive:1fglYbpeblCvHp2xeCCFombUOkR6F66oC",
+            download:"https://ouo.io/lcxYmn",
+          },
+
+ 
+        ],
+              
+},
 ];
