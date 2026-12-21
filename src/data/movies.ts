@@ -2292,8 +2292,8 @@ export const movies: Movie[] = [
         opcion: [
           {
             title: "Opcion 1",
-            file: "drive:1fglYbpeblCvHp2xeCCFombUOkR6F66oC",
-            download:"https://ouo.io/lcxYmn",
+            file: "drive:1YNX2PnTt6NGAIp9OkgML82S-4lqQI61-",
+            download:"https://ouo.io/XZN9Rb",
           },
 
  
