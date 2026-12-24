@@ -2305,4 +2305,44 @@ export const movies: Movie[] = [
         ],
               
 },
+{
+    id: "100",
+    title: "Mi pobre angelito",
+    year: 1990,
+    languaje:["Español Latino"],
+    description:"Kevin McAllister es un niño de ocho años que forma parte de una familia grande. Por un descuido, se queda solo en su hogar cuando toda su familia se va de vacaciones a Francia. A lo largo de esta experiencia, Kevin descubre cómo sobrevivir por su cuenta y se defiende de Harry y Marv, dos ladrones que intentan robar en las casas vacías de su vecindario. Mientras tanto, su madre, Kate, al darse cuenta de su ausencia, emprende un viaje lleno de peripecias de regreso a Chicago para reunirse con él.",
+    trailer:"youtube:sptc2IcHnc4",
+    thumbnail: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcgXXbfTnOTmh3dKgP0CCtITwthsI939wSu4Xa4RbWrarjLcUyrRkMSJov&s=10",
+    genre: ["Navidad","Comedia","Familia"],
+    gallery:[],
+        opcion: [
+          {
+            title: "Opcion 1",
+            file: "drive:1vdRqbT7Qg5LPnPjcgi7eAskiAU9fUT3A",
+            download:"https://ouo.io/Asqlq7",
+          },
+ 
+        ],
+              
+},
+{
+    id: "101",
+    title: "El Grinch",
+    year: 2018,
+    languaje:["Español Latino"],
+    description:"Cada año, durante la Navidad, los habitantes del lugar interrumpen su tranquila soledad con festividades cada vez más extravagantes, brillantes y ruidosas. Cuando los Quién anuncian que este año organizarán una Navidad tres veces más grandiosa, el Grinch se da cuenta de que solo hay una forma de recuperar algo de paz y silencio: robar la Navidad. Para ello, decide disfrazarse de Papá Noel en la Nochebuena, utilizando un reno muy especial para tirar de su trineo. Mientras tanto, en Villa Quién, una dulce niña llamada Cindy-Lou, rebosante de espíritu navideño, planea con sus amigos atrapar a Papá Noel durante su visita en Nochebuena para agradecerle por ayudar a su madre trabajadora. Sin embargo, a medida que se acerca la noche mágica, sus buenas intenciones corren el riesgo de chocar con las del Grinch, que son mucho más maliciosas. ¿Logrará Cindy-Lou cumplir su anhelo de conocer a Papá Noel? ¿Podrá el Grinch poner fin a la celebración navideña de los Quién de una vez por todas?",
+    trailer:"youtube:N2lzGmhf0yY",
+    thumbnail: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhU489Sd3P7hPPZDpgVzs91YWIn8f7llNYTzv1Q7Z4d_88NaCNdHtAN10&s=10",
+    genre: ["Navidad","Comedia","Familia","Animación"],
+    gallery:[],
+        opcion: [
+          {
+            title: "Opcion 1",
+            file: "drive:1q7RJOrSw5qsmm-yGBTnMqcaJl2mU2Y1g",
+            download:"https://ouo.io/pOiYS7",
+          },
+ 
+        ],
+              
+}
 ];
