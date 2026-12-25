@@ -2292,13 +2292,13 @@ export const movies: Movie[] = [
         opcion: [
           {
             title: "Opcion 1",
-            file: "drive:1YNX2PnTt6NGAIp9OkgML82S-4lqQI61-",
-            download:"https://ouo.io/XZN9Rb",
+            file: "drive:1uwrT_44QuHqITzDT3BS0Mi8dvki61Hcb",
+            download:"https://ouo.io/NOgl33",
           },
                     {
             title: "Opcion 2",
-            file: "mega:IIVnzDRI#Op9ojUZVG83TwvuttjRswYaJBjpTlJZjHXORRd94Iss",
-            download:"https://ouo.io/d4L3aF",
+            file: "mega:Yck1gQZa#6vITP_cfoJUtxAtMa_8HvkeroQKqLxt2UbzBotA7-eo",
+            download:"https://ouo.io/wimOSU",
           },
 
  
