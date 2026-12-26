@@ -2344,5 +2344,65 @@ export const movies: Movie[] = [
  
         ],
               
+},
+{
+    id: "102",
+    title: "Dune",
+    year: 2021,
+    languaje:["Español Latino"],
+    description:"El descendiente de una familia aristocrática busca vengar el fallecimiento de su progenitor mientras se encarga de salvar un planeta abundante en especias que le ha sido asignado para proteger. Esta es una nueva versión cinematográfica de las obras de Frank Herbert, que ya habían sido llevadas al cine por David Lynch en 1984.",
+    trailer:"youtube:GooZSRSWdLQ",
+    thumbnail: "https://m.media-amazon.com/images/I/81oF6U9jcrL._AC_UF894,1000_QL80_.jpg",
+    genre: ["Ciencia Ficción","Aventura","Acción"],
+    gallery:[],
+        opcion: [
+          {
+            title: "Opcion 1",
+            file: "drive:1qcCJhTJP022NzT5Fo2kIvkcwVF3-K39F",
+            download:"https://ouo.io/IEVHOx",
+          },
+ 
+        ],
+              
+},
+{
+    id: "103",
+    title: "Dune Parte 2",
+    year: 2024,
+    languaje:["Español Latino"],
+    description:"Acompaña a Paul Atreides en su legendario viaje mientras se une a Chani y los Fremen en una lucha de venganza contra aquellos que arruinaron su familia. Al tener que decidir entre el amor de su vida y el destino del universo, Paul lucha por prevenir un futuro sombrío que solo él es capaz de anticipar.",
+    trailer:"youtube:pMe_te9QUa0",
+    thumbnail: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWh55m_CmKMTRWqmwKyASv8lpnsO_30f58dTTniigwgHrSB36PaxsgGg0a&s=10",
+    genre: ["Ciencia Ficción","Aventura","Acción"],
+    gallery:[],
+        opcion: [
+          {
+            title: "Opcion 1",
+            file: "drive:1-biNkHK-OEtca8xRD-soETtHwkEwc_9q",
+            download:"https://ouo.io/36XIwq",
+          },
+ 
+        ],
+              
+},
+{
+    id: "104",
+    title: "Dune Parte 3",
+    year: 2026,
+    languaje:["Español Latino"],
+    description:"Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
+    trailer:"youtube:Y0ilR3WbRMc",
+    thumbnail: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_8Tc5wat9Fk6gDJnqyztlHjFOLWaICRt7ZjW4BJlnHwrYmPSKWo51aQA&s=10",
+    genre: ["Ciencia Ficción","Aventura","Acción"],
+    gallery:[],
+        opcion: [
+          {
+            title: "Opcion 1",
+            file: "drive:1vnbsURvDVwK-Ndq9Rh2EjsqyFhHaLpPI",
+            download:"https://ouo.io/vCwe7H",
+          },
+ 
+        ],
+              
 }
 ];
