@@ -1498,8 +1498,8 @@ export const series: Serie[] = [
           },    
                              {
             title: "Episodio 13",
-            file: "drive:10CQmH9ZU7RY2Hn2rFO23MX0GUi0koF8e",
-            download:"https://ouo.io/Gs1eaQ",
+            file: "drive:1UQmo8kPYWWO4OkVstaDunyC5OC9K5pdo",
+            download:"https://ouo.io/oZqGj8",
           },                     
         ],
       },
