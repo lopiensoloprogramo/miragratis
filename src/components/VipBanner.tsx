@@ -32,6 +32,16 @@ export default function VipBanner() {
           <p className="mt-3 text-sm font-semibold text-yellow-400">
             🚀 Hazte VIP por solo S/5
           </p>
+          <p className="mt-3 text-sm font-semibold text-yellow-400">
+            <Link
+            to="/vip-acceso"
+            className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-green-500 px-5 py-3 font-bold text-black transition hover:bg-yellow-400 sm:w-auto"
+            >
+             ¿Ya eres vip? INICIA SESIÓN AQUÍ!
+            <ArrowRight size={18} />
+          </Link>
+           
+          </p>
         </div>
 
         <div className="shrink-0">
