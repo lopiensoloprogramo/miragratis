@@ -508,6 +508,11 @@ export const series: Serie[] = [
             file: "mega:jdIhhLSJ#0NM2awd9cMcNgEk8z5Hz_S6aq6vizOkf5BVlVxiDass",
             download:"https://ouo.io/EqG2qZ",
           },
+                                                  {
+            title: "Episodio 10",
+            file: "mega:5ZEVQKzJ#RQo72WhL_qgdwOlt2SWKi01Dlm5x7_C1nnVGPxIVpyk",
+            download:"https://ouo.io/3kPNzM5",
+          },
          
         ],
       },
@@ -1833,7 +1838,7 @@ export const series: Serie[] = [
   },
     {
     id: "21",
-    title: "Harry Potter y la piedra Filosofal(2026) ",
+    title: "Harry Potter y la piedra Filosofal(2026)",
     year: 2026,
     languaje:["Español Latino"],
     description: "Harry Potter no tiene nada de especial, o al menos eso es lo que le dice su tía Petunia. Pero cuando llega una misteriosa carta de admisión en el Colegio Hogwarts de Magia y Hechicería se abre la puerta a un mundo oculto de magia, amistad y aventura. Sin embargo, tras los muros encantados de Hogwarts se esconden oscuros secretos. Harry debe encontrar el coraje para demostrar su valía frente al mago más oscuro de todos.",
