@@ -1833,7 +1833,7 @@ export const series: Serie[] = [
   },
     {
     id: "21",
-    title: "Harry Potter",
+    title: "Harry Potter y la piedra Filosofal(2026) ",
     year: 2026,
     languaje:["Español Latino"],
     description: "Harry Potter no tiene nada de especial, o al menos eso es lo que le dice su tía Petunia. Pero cuando llega una misteriosa carta de admisión en el Colegio Hogwarts de Magia y Hechicería se abre la puerta a un mundo oculto de magia, amistad y aventura. Sin embargo, tras los muros encantados de Hogwarts se esconden oscuros secretos. Harry debe encontrar el coraje para demostrar su valía frente al mago más oscuro de todos.",
