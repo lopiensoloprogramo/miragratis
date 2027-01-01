@@ -1831,4 +1831,34 @@ export const series: Serie[] = [
       
     ],
   },
+    {
+    id: "21",
+    title: "Harry Potter",
+    year: 2026,
+    languaje:["Español Latino"],
+    description: "Harry Potter no tiene nada de especial, o al menos eso es lo que le dice su tía Petunia. Pero cuando llega una misteriosa carta de admisión en el Colegio Hogwarts de Magia y Hechicería se abre la puerta a un mundo oculto de magia, amistad y aventura. Sin embargo, tras los muros encantados de Hogwarts se esconden oscuros secretos. Harry debe encontrar el coraje para demostrar su valía frente al mago más oscuro de todos.",
+    trailer:"youtube:SJVmeJaS44s",
+    thumbnail: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzhB4OhPMs9eK7v2DEQCOjrDjK8c_P8QPRCM2dq8XYGw&s=10",
+    genre: ["Fantasía","Drama","Familiar"],
+    createdAt: Date.now(),
+    seasons: [
+      {
+        seasonNumber: 1,
+        episodes: [
+          {
+            title: "Episodio 1",
+            file: "mega:UQ9U1YiZ#5pOZDXCbTtxYD1huZe95Su_0OfAs0frufu0d5FDb-Fg",
+            download:"https://ouo.io/pcqn3bW",
+          },
+          {
+            title: "Episodio 2",
+            file: "mega:BUVTCToC#DjNngJE4fu2QLlCVPev3EDC5ctZJJ_dOuhH2A6CSsYY",
+            download:"https://ouo.io/gcvmAZ",
+          },                                              
+        ],
+  
+      },
+        
+    ],
+  },
 ];

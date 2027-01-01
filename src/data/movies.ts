@@ -2404,5 +2404,125 @@ export const movies: Movie[] = [
  
         ],
               
+},
+{
+    id: "105",
+    title: "Harry Potter y la piedra filosofal (2001)",
+    year: 2001,
+    languaje:["Español Latino"],
+    description:"El día en que cumple once años, Harry Potter se entera de que es hijo de dos destacados hechiceros, de los que ha heredado poderes mágicos. En la escuela Hogwarts de Magia y Hechicería, donde se educa con otros niños que también tienen poderes especiales, aprenderá todo lo necesario para ser mago.",
+    trailer:"youtube:l91Km49W9qI",
+    thumbnail: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwaSmfilOjbe9LoQzsfYUZO5aCpmyqR0Db7pZvCg61Gg&s=10",
+    genre: ["Fantasía,","Ciencia Ficción","Aventura","Familiar"],
+    gallery:[],
+        opcion: [
+          {
+            title: "Opcion 1",
+            file: "drive:1Gck4x9FfsJ1OumvGvYjD72f25tSpoAkQ",
+            download:"https://ouo.io/bd9pq4j",
+          },
+ 
+        ],
+              
+},
+{
+    id: "106",
+    title: "Harry Potter y la cámara secreta (2002)",
+    year: 2002,
+    languaje:["Español Latino"],
+    description:"Terminado el verano, Harry (Radcliffe) no ve la hora de abandonar la casa de sus odiosos tíos, pero, inesperadamente se presenta en su dormitorio Dobby, un elfo doméstico, que le anuncia que correrá un gran peligro si vuelve a Hogwarts. A pesar de los esfuerzos del elfo por retenerlo, Harry es rescatado por Ron y sus hermanos, con la ayuda de un coche volador, y recibido con los brazos abiertos en el cálido hogar de los Weasley.",
+    trailer:"youtube:C8CL5TbiFwY",
+    thumbnail: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKHOlcB7RioWYHjO0_cuybRkJ8aRaxHhcEb9qpgYPRyA&s=10",
+    genre: ["Fantasía,","Ciencia Ficción","Aventura","Familiar"],
+    gallery:[],
+        opcion: [
+          {
+            title: "Opcion 1",
+            file: "drive:1KOcsIKhKWEmYkXPVkjcoZyxpeTt1exSW",
+            download:"https://ouo.io/lhyanfM",
+          },
+ 
+        ],
+              
+},
+{
+    id: "107",
+    title: "Harry Potter y el prisionero de Azkaban (2004)",
+    year: 2004,
+    languaje:["Español Latino"],
+    description:"Cuando Harry Potter y sus amigos vuelven a Hogwarts para cursar su tercer año de estudios, se ven involucrados en un misterio: de la prisión para magos de Azkaban se ha fugado Sirius Black, un peligroso mago que fue cómplice de Lord Voldemort y que intentará vengarse de Harry Potter. El joven aprendiz de mago contribuyó en gran medida a la condena de Sirius, por lo que hay razones para temer por su vida.",
+    trailer:"youtube:cCC_mdE5rJk",
+    thumbnail: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPpO0VQM5M2hJ-1MVU-fCKcXneYsN09Hxf0Ty0kP1Psg&s=10",
+    genre: ["Fantasía,","Ciencia Ficción","Aventura","Familiar"],
+    gallery:[],
+        opcion: [
+          {
+            title: "Opcion 1",
+            file: "mega:9M8iDazA#Kou4_DvoXxlRSPC4duVK-N2FbOZgdAcBsVF65ubNeR4",
+            download:"https://ouo.io/sXqBjS",
+          },
+ 
+        ],
+              
+},
+{
+    id: "108",
+    title: "Harry Potter y el cáliz de fuego (2005)",
+    year: 2005,
+    languaje:["Español Latino"],
+    description:"La cuarta parte de la serie del niño mago comienza con la Copa Internacional de Quidditch. Cuenta también el inicio de la atracción por Cho Chang y otro año de magia, en el que una gran sorpresa obligará a Harry a enfrentarse a muchos desafíos temibles. También habrá un torneo de magia para tres escuelas, y el temido regreso de «Aquel-que-no-debe-ser-nombrado».",
+    trailer:"youtube:RujB2oqRzSA",
+    thumbnail: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyrXUvzuaf1i4bKkR6o-vcL0t1rRk9iTaax4GXgQNFRA&s=10",
+    genre: ["Fantasía,","Ciencia Ficción","Aventura","Familiar"],
+    gallery:[],
+        opcion: [
+          {
+            title: "Opcion 1",
+            file: "mega:IBkkHSiZ#IV0niEd3qTeu9yNi5AG_VryP9mbOcd9jRfkdWQr7YDw",
+            download:"https://ouo.io/VtpziR",
+          },
+ 
+        ],
+              
+},
+{
+    id: "109",
+    title: "Harry Potter y la orden del Fénix (2007)",
+    year: 2007,
+    languaje:["Español Latino"],
+    description:"Las tediosas vacaciones en casa de sus tíos todavía no han acabado y Harry se encuentra más inquieto que nunca. Apenas ha tenido noticias de Ron y Hermione y presiente que algo extraño está sucediendo en Hogwarts. En efecto, cuando por fin empieza el curso, sus temores se hacen realidad. El Ministerio de Magia niega que Voldemort haya regresado e inicia una campaña de desprestigio contra Harry y Dumbledore, encomendando a la horrible profesora Dolores Umbridge la tarea de vigilar todos sus movimientos. Así, pues, además de sentirse solo e incomprendido, Harry sospecha que Voldemort puede adivinar sus pensamientos e intuye que el temible mago trata de apoderarse de un objeto secreto que le permitiría recuperar su destructivo poder.",
+    trailer:"youtube:vz2_xS4TN6w",
+    thumbnail: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGxmhvLIQaQBP78M5GYeJ1CH62A_ZfZLW_UE_XSYlpNxX7b81-aGYrL6bq&s=10",
+    genre: ["Fantasía,","Ciencia Ficción","Aventura","Familiar"],
+    gallery:[],
+        opcion: [
+          {
+            title: "Opcion 1",
+            file: "mega:QNkQWAZK#iT8uNTNQSMaOa3Tv0ZrcXuuzYdnHgbTMw-mMT2uM2j0",
+            download:"https://ouo.io/DtI55J7",
+          },
+ 
+        ],
+              
+},
+{
+    id: "110",
+    title: "Harry Potter y el misterio del príncipe (2009)",
+    year: 2009,
+    languaje:["Español Latino"],
+    description:"Con dieciséis años cumplidos, Harry inicia el sexto curso en Hogwarts en medio de terribles acontecimientos que asolan Inglaterra. Elegido capitán del equipo de Quidditch, los entrenamientos, los exámenes y las chicas ocupan todo su tiempo, pero la tranquilidad dura poco. A pesar de los férreos controles de seguridad que protegen la escuela, dos alumnos son brutalmente atacados. Dumbledore sabe que se acerca el momento, anunciado por la Profecía, en que Harry y Voldemort se enfrentarán a muerte. El anciano director pedirá ayuda a Harry y juntos emprenderán un peligroso viaje. Para debilitar al enemigo, el joven mago cuenta con la ayuda de un viejo libro de pociones perteneciente a un misterioso personaje que se hace llamar el Príncipe Mestizo",
+    trailer:"youtube:8bgLXigzeso",
+    thumbnail: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYpwM9rUUUbCr6bDKU06JKGqbM53c0r-7pTNOl-iQ-Hg&s=10",
+    genre: ["Fantasía,","Ciencia Ficción","Aventura","Familiar"],
+    gallery:[],
+        opcion: [
+          {
+            title: "Opcion 1",
+            file: "mega:sBMggICT#eiA1Rpp5DEp9RUEtHiLQob578UNKbD56An-9ZYF_c8Q",
+            download:"https://ouo.io/a6Bf87",
+          },
+ 
+        ],
+              
 }
 ];
